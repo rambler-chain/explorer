@@ -87,7 +87,7 @@ defmodule EthereumJsonrpc.MixProject do
       {:hackney, "~> 1.18"},
       {:poolboy, "~> 1.5.2"},
       {:logger_json, "~> 5.1"},
-      {:websockex, "~> 0.4.3"}
+      {:websockex, "~> 0.5.1"}
     ]
   end
 end
